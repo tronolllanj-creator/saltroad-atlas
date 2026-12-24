@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SALTROAD ATLAS</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #111a21;
+    color: #c8d6e5;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+  #game-container {
+    position: relative;
+    width: 1280px;
+    height: 720px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+    background: #0b1318;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    cursor: crosshair;
+  }
+  #status {
+    margin-top: 10px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #8395a7;
+    height: 20px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game" width="1280" height="720"></canvas>
+  </div>
+  <p id="status" aria-live="polite">Loading Saltroad Atlas...</p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
